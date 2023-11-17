@@ -1,1 +1,1 @@
-Welcome to the SAEIFPE wiki!
+Sejam bem-vindos(a) a wiki do SAEIFPE!
