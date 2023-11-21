@@ -7,6 +7,7 @@ Segue o passo a passo para instalar e executar a aplicação do SAEIFPE em siste
 * PHP 8.1+
 * npm
 * node 18+
+* MySql 
 
 ## Instalação
 Utilizando um terminal, entre na pasta da aplicação e execute os seguintes comandos:
