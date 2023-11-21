@@ -11,7 +11,7 @@ Segue o passo a passo para instalar e executar a aplicação do SAEIFPE em siste
 
 ## Instalação
 Utilizando um terminal, entre na pasta da aplicação e execute os seguintes comandos:
-* `cp .env.example .env` : copie o arquivo e forneça as informações das variáveis de seu ambiente, como o banco de dados por exemplo;
+* `cp .env.example .env` : copie o arquivo e forneça as informações das variáveis de seu ambiente, alterando os valores dos campos `DB_USERNAME` e `DB_PASSWORD` e outros, conforme seja necessário. Ainda nesse arquivo, é preciso alterar os campos de `MAIL`, para isso, vá até o site mailtrap.io, faça o login e siga os passos: vá até "Email Testing" à esquerda, clique em "My inbox" e em "Integrations" escolha Laravel 9+, e copie o que o sistema fornecer para os campos equivalentes no seu arquivo .env;
 * `npm install` : execute para instalar as dependências do projeto;
 * `composer install` : também gerencia as dependências do projeto, mais especificamente bibliotecas e pacotes PHP.
 
