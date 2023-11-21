@@ -3,7 +3,7 @@
 Segue o passo a passo para instalar e executar a aplicação do SAEIFPE em sistemas operacionais convencionais, como Windows e Linux.
 
 ## Requisitos
-* Laravel
+* Composer
 * PHP 8.1+
 * npm
 * node 18+
@@ -18,8 +18,8 @@ Uma vez instalada, não é necessário executar novamente esses comandos.
 
 ## Execução
 Ainda no terminal, na pasta da aplicação, execute os seguintes comandos em ordem para execução:
-* `php artisan migrate:fresh --seed` : Recria todas as tabelas do banco de dados, executando novamente as migrações (migrations) do zero;
+* `php artisan migrate --seed` : cria todas as tabelas do banco de dados, executando as migrações (migrations);
 * `php artisan serve` : Execute este comando no terminal que já vem sendo utilizado para iniciar um servidor de desenvolvimento integrado;
 * `npm run dev` :  Abra outro terminal, na mesma pasta, para executar este comando e iniciar a compilação de ativos.
 
-Agora a aplicação já está em execução no `localhost` para utilização, testes ou desenvolvimento.
+Agora a aplicação já está em execução em `localhost` na porta 8000 para utilização, testes e desenvolvimento.
