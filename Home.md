@@ -19,7 +19,7 @@ Uma vez instalada, não é necessário executar novamente esses comandos.
 
 ## Execução
 Ainda no terminal, na pasta da aplicação, execute os seguintes comandos em ordem para execução:
-* `php artisan migrate --seed` : cria todas as tabelas do banco de dados, executando as migrações (migrations);
+* `php artisan migrate --seed` : Esse comando executa as migrations, que cria todas as tabelas;
 * `php artisan serve` : Execute este comando no terminal que já vem sendo utilizado para iniciar um servidor de desenvolvimento integrado;
 * `npm run dev` :  Abra outro terminal, na mesma pasta, para executar este comando e iniciar a compilação de ativos.
 
