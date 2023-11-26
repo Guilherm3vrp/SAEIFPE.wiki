@@ -3,7 +3,7 @@
 Segue o passo a passo para instalar e executar a aplicação do SAEIFPE em sistemas operacionais convencionais, como Windows e Linux.
 
 ## Requisitos
-* Composer
+* Composer 2+
 * PHP 8.1+
 * npm 9+
 * node 18+
